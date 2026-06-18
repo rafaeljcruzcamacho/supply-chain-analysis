@@ -1,0 +1,6 @@
+data/raw/
+*.zip
+*.pbix
+__pycache__/
+*.pyc
+.env
